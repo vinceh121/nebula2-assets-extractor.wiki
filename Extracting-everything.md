@@ -19,5 +19,5 @@ The `extract` command needs multiple arguments: `--format`, `--model`, `--input`
 
 A typical command would be
 ```
-java -jar nebula2-assets-extractor-0.2.1-jar-with-dependencies.jar --format=png --model=project-nomads.classmodel.json --input=data.npk --output=out
+java -jar nebula2-assets-extractor-0.2.1-jar-with-dependencies.jar extract --format=png --model=project-nomads.classmodel.json --input=data.npk --output=out
 ```
